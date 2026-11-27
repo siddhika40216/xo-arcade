@@ -1,4 +1,3 @@
-@'
 # XO Arcade - LAN Multiplayer Tic-Tac-Toe
 
 A two-player Tic-Tac-Toe desktop game that works over a local network (LAN).
@@ -70,3 +69,10 @@ jar cfe xoarcade.jar App -C out .
 mkdir installer-input
 Copy-Item xoarcade.jar installer-input\xoarcade.jar -Force
 jpackage --type exe --name XOArcade --app-version 1.0 --vendor "Siddhika" --input installer-input --main-jar xoarcade.jar --main-class App --icon logo.ico --win-menu --win-shortcut --win-dir-chooser --dest output
+
+
+The installer includes its own Java runtime, so Java is not needed on the user's PC.
+
+## Author
+
+Siddhika | Roll No. 249
