@@ -1,0 +1,10 @@
+@"
+out/
+appimg/
+installer-input/
+output/
+*.class
+*.jar
+*.exe
+.vscode/
+"@ | Set-Content .gitignore
